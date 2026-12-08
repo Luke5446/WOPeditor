@@ -1,6 +1,6 @@
 {
  "source": "works-order-editor",
- "savedAt": "2026-12-07T11:59:59.056Z",
+ "savedAt": "2026-12-08T10:00:13.524Z",
  "styles": {
   "OHCJ0001M": {
    "code": "OHCJ0001M",
@@ -317,6 +317,7 @@
     ]
    ],
    "mfg": [
+    "Make waist ties. bag out one end.  Edgestitch long edge.",
     "Make neck strap. Fold in half and enclose raw edges. Set to top of bib.",
     "Set darts. Stitch to nothing 1cm past the steck hole. Backtack stitching to secure.",
     "Set neck straps to top of BIB TOP and set BIB TOPS together at top edge.",
@@ -360,7 +361,7 @@
    "importedAt": "2026-12-03",
    "alias": [],
    "tol": "",
-   "editedAt": "2026-12-07"
+   "editedAt": "2026-12-08"
   }
  },
  "charts": {},
@@ -429,6 +430,15 @@
      "fabrics"
     ],
     "note": "Up-dated variant and marker details with product code. Fabric rating changed to 0.55m from 0.67m. 4 marked in.",
+    "via": "editor"
+   },
+   {
+    "at": "2026-12-08T10:00:13.523Z",
+    "by": "JH",
+    "what": [
+     "manufacturing"
+    ],
+    "note": "Up-dated manufacturing details.  Testing process.",
     "via": "editor"
    }
   ]
