@@ -69,3 +69,11 @@ Run against the real `index.html` in Chromium: `npm i playwright` then
 |---|---|
 | `tests/test-history.js` | The change history: a save refused without a reason; the entry (when, who, what, why) recorded with one; kept in the browser copy, the `edits.json` payload and the export; shown on the style; an entry back from data.json merged in; a save that changes nothing asks nothing; the history surviving a reload; a bulk edit needing a reason |
 | `tests/test-cloud.js` | The saved changes in `edits.json` against a stand-in GitHub API: browser-only without a token; the browser copy written on the first run with one; a save writing once; a fresh browser reading the file; the newer copy winning either way; a stale sha read again; another PC's later save not written over |
+
+## Renamed codes
+
+- 17 Dec 2026: `CT0001` (Clean Linen short-leg chef trousers, Small) is now
+  `CT0001S`, with trim `CT3082SS03` in place of the retired `BULKCT3082SS03`.
+  On GitHub Pages the editor reads the live Production Plan data, which carries
+  the rename; the offline snapshot (`SNAP` in `index.html`) was renamed to
+  match.
